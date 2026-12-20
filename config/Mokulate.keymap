@@ -64,38 +64,20 @@
         compatible = "zmk,combos";
 
         ctrl {
-            bindings = <&kp LCTRL>;
+            bindings = <&kp Z>;
             key-positions = <4 3>;
             layers = <2>;
         };
 
-        Alt {
-            bindings = <&kp LEFT_ALT>;
-            key-positions = <15 16>;
-            layers = <2>;
-        };
-
         senhaba_y {
-            bindings = <&kp Y>;
+            bindings = <&kp LC(S)>;
             key-positions = <5 4>;
             layers = <2>;
         };
 
         alt_num2 {
-            bindings = <&kp LA(KP_NUMBER_2)>;
+            bindings = <&kp Q>;
             key-positions = <3 2>;
-            layers = <2>;
-        };
-
-        alt_num0 {
-            bindings = <&kp LA(KP_NUMBER_0)>;
-            key-positions = <2 1>;
-            layers = <2>;
-        };
-
-        ctrl_alt {
-            bindings = <&ctrl_alt>;
-            key-positions = <1 13>;
             layers = <2>;
         };
     };
@@ -149,10 +131,10 @@
         CURSOR {
             display-name = "CS";
             bindings = <
-&kp GRAVE  &kp J   &kp G          &kp E                &ctrl_Z         &kp P            &kp LPAR         &kp KP_SLASH     &kp KP_PLUS    &kp KP_NUMBER_7  &kp KP_NUMBER_8  &kp KP_NUMBER_9
-&mo 4      &kp W   &kp LC(D)      &kp M                &kp F4          &kp LC(S)        &kp RPAR         &kp KP_MULTIPLY  &kp KP_MINUS   &kp KP_NUMBER_4  &kp KP_NUMBER_5  &kp KP_NUMBER_6
-&kp LC(B)  &kp F5  &kp LC(LS(D))  &kp DEL              &kp LEFT_SHIFT  &kp LS(LC(F))    &kp LEFT_ARROW   &kp KP_NUMLOCK   &kp UNDER      &kp KP_NUMBER_1  &kp KP_NUMBER_2  &kp KP_NUMBER_3
-&kp O      &kp I   &kp LC(LS(I))  &kp LC(KP_NUMBER_0)  &kp SPACE       &kp Z            &kp RIGHT_ARROW  &to 0            &kp BACKSPACE  &kp KP_NUMBER_0  &kp KP_DOT       &kp KP_ENTER
+&kp GRAVE  &kp J   &kp G          &kp E                &ctrl_Z         &kp P        &kp LPAR         &kp KP_SLASH     &kp KP_PLUS    &kp KP_NUMBER_7  &kp KP_NUMBER_8  &kp KP_NUMBER_9
+&mo 4      &kp W   &kp LC(D)      &kp M                &kp F4          &kp C        &kp RPAR         &kp KP_MULTIPLY  &kp KP_MINUS   &kp KP_NUMBER_4  &kp KP_NUMBER_5  &kp KP_NUMBER_6
+&kp LC(B)  &kp F5  &kp LC(LS(D))  &kp DEL              &kp LEFT_SHIFT  &kp LALT     &kp LEFT_ARROW   &kp KP_NUMLOCK   &kp UNDER      &kp KP_NUMBER_1  &kp KP_NUMBER_2  &kp KP_NUMBER_3
+&kp O      &kp I   &kp LC(LS(I))  &kp LC(KP_NUMBER_0)  &kp SPACE       &kp LCTRL    &kp RIGHT_ARROW  &to 0            &kp BACKSPACE  &kp KP_NUMBER_0  &kp KP_DOT       &kp KP_ENTER
             >;
         };
 
@@ -169,10 +151,10 @@
         BLUETOOTH {
             display-name = "BT";
             bindings = <
-&kp ESC  &kp LC(NUMBER_6)  &kp LS(LC(T))  &kp LC(NUMBER_7)  &kp LC(NUMBER_5)  &kp LC(NUMBER_3)       &none   &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4
-&none    &kp C             &kp U          &kp LS(Q)         &kp LS(I)         &kp B                  &none   &none         &none         &none         &none         &bt BT_CLR
-&none    &none             &none          &kp F3            &kp T             &kp LC(KP_NUMBER_9)    &none   &none         &none         &none         &none         &bt BT_CLR_ALL
-&to 0    &none             &kp LC(E)      &kp K             &kp ENTER         &kp LC(KP_NUMBER_3)    &trans  &trans        &none         &none         &none         &trans
+&kp ESC  &kp LA(KP_NUMBER_2)  &kp LS(LC(T))  &kp LC(NUMBER_7)  &kp LC(NUMBER_5)  &kp LC(NUMBER_3)    &none   &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4
+&none    &kp LA(KP_NUMBER_0)  &kp U          &kp LS(Q)         &kp LS(I)         &kp X               &none   &none         &none         &none         &none         &bt BT_CLR
+&none    &none                &kp LC(E)      &kp LC(NUMBER_6)  &kp F3            &kp B               &none   &none         &none         &none         &none         &bt BT_CLR_ALL
+&to 0    &kp T                &kp K          &kp LC(LS(F))     &kp Y             &kp ENTER           &trans  &trans        &none         &none         &none         &trans
             >;
         };
     };
